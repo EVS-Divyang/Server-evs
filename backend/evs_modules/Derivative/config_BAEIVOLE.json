@@ -1,0 +1,133 @@
+{
+	"BAEIVOLE": {
+		"BasketCurrency": "EUR",
+		"RefUndDataDbMapping": {"ticker": "V2X Index", "db":"production", "table":"price", "columns":["date","px"], "range":{"start":-4,"end":0}},		
+		"SettleUndDataDbMapping": {"ticker": "V2XSET Index", "db":"production", "table":"price", "columns":["date","px"], "range":{"start":-4,"end":0}},
+		"RefVolDataDbMapping": {"ticker": "V2X Index", "db":"production", "table":"price", "columns":["date","px"], "range":{"start":-4,"end":0}},
+		"OptionDataDbMapping": {"evs_ident": "DSS_V2X Index_Monthly", "db":"production", "table":"options_prices", "columns":["*"], "range":{"start":-4,"end":0}},
+		"OPT_EODP_TYPE" : "Settle",
+		"OPT_EODP_FLOOR" : 0,
+		"CLOSE_TIME" : "17:30",
+		"EXPIRATION_TIME" : "12:00",
+		"USE_SPOT_AS_FWD" : 1,
+		"EX" :["Monthly","Monthly"],
+		"Ex_type" :"Not Abs",
+		"PartialHolDataSwitchDate" :[],
+		"TwapDataDbMapping": {"db":"production", "table":"twap", "columns":["*"], "range":{"start":-1,"end":0}},
+		"IntRateDataDbMapping": {"db":"production", "table":"price", "columns":["*"], "range":{"start":-4,"end":0}},
+		"IntRateTickers": "EUR001M Index",
+		"IndexHolidaysDbMapping": {"db":"production", "table":"calendar", "columns": ["date"], "calendar_code":["DT"],"calendar_col_name":"cdr"},
+		"PartialHolDataDbMapping": {"db":"production", "table":"calendar",  "calendar_code":["DTP"]},
+		"FutExDataDbMapping": {"ticker": "FVS Index", "db":"production", "table":"futures", "columns":["*"]},
+		"PartialTradingDays": [],
+		"HolidaysAdditions": [],
+		"HolidaysDeletions": [],
+		"VolDataStartDay": "2021-01-26",
+		"OptionExpiriesToSelect": {"Daily":{}, "Weekly":{}, "Monthly":{"1":{"min_days_to_expiry":10},"2":{"min_days_to_expiry":10}}, "Quarterly":{}},
+		"Underlier" : "FVS",
+		"DaysInYear": 365,
+		"ForwardType" : "SpotBeforeClose",
+		"SelectionType" : "Delta",
+		"TARGET_SELECTION" :[0.3,0.3],
+		"NOption" : 1,
+		"TargetSelection" :0.05,
+		"UnderlierMonthsMapping": {
+            "1": "H", "2": "H",
+			"3": "M", "4": "M", "5": "M",
+            "6": "U", "7": "U", "8": "U",
+			"9": "Z", "10": "Z", "11": "Z",
+            "12": "H"
+		},
+		"UNDRLYNG_STRAT_FXD_SZNG": [1,1],
+		"UNDRLYNG_STRAT_PSTN":[-1,1],
+		"UNDRLYNG_STRAT_NUM_STK":[1,1],
+		"UNDRLYNG_STRAT_NTNL_MULT":[0.000476190476,0.000476190476],
+		"UNDRLYNG_STRAT_DPNDNT":[0,0],
+		"UNDRLYNG_STRAT_VAF":[0.5,1],
+		"UNDRLYNG_STRAT_DHI":[1,0],
+		"UNDRLYNG_STRAT_STK_VOL_PNTS": ["N/A",50],
+		"UNDRLYNG_STRAT_SETTLE_FLTRNG" :["N/A",0.05],
+		"UNDRLYNG_STRAT_OPI": 1,
+		"UndStrategyInfo" : {
+			"1": {
+				"UNDRLYNG_STRAT_OPT_TYPE" : "C",
+				"UNDRLYNG_STRAT_OPT_EXPRY" : "Monthly",
+				"UNDRLYNG_STRAT_EXPRY_THRSH_DAYS" : 10,
+				"UNDRLYNG_STRAT_EXPRY_NUM" : 1,
+				"UNDRLYNG_STRAT_PCT_TGT_STK": 0.30,
+				"UNDRLYNG_STRAT_TGT_STK_TYPE" : "Delta",
+				"UNDRLYNG_STRAT_STK_VOL_PNTS" : "N/A",
+				"UNDRLYNG_STRAT_SETTLE_FLTRNG" : "N/A",
+				"UNDRLYNG_STRAT_FXD_SZNG" : 1,
+				"UNDRLYNG_STRAT_ROLL_FUT" : 0,
+				"UNDRLYNG_STRAT_FUT_EXPRY_THRSH_DAYS" : "N/A",
+				"UNDRLYNG_STRAT_NUM_STK" : 1,
+				"UNDRLYNG_STRAT_NTNL_MULT" : 0.000476,
+				"UNDRLYNG_STRAT_PSTN" : -1,
+				"UNDRLYNG_STRAT_DPNDNT" : 0,
+				"UNDRLYNG_STRAT_PRM_MULT" : "N/A",
+				"UNDRLYNG_STRAT_NUM_TWAP_WNDWS" : 4,
+				"UNDRLYNG_STRAT_DHI" : 1,
+				"UNDRLYNG_STRAT_OPI": 1,
+				"UNDRLYNG_STRAT_FUT_ROLL_WNDW_OFFSET" : "N/A",
+				"UNDRLYNG_STRAT_VAF" : 0.5,
+				"UNDRLYNG_STRAT_NUM_TWAP_WNDWS_EXPRY" : 2,
+				"UNDRLYNG_STRAT_NUM_TWAP_WNDWS_PT" : 1  
+			},
+			"2": {
+				"UNDRLYNG_STRAT_OPT_TYPE" : "C",
+				"UNDRLYNG_STRAT_OPT_EXPRY" : "Monthly",
+				"UNDRLYNG_STRAT_EXPRY_THRSH_DAYS" : 10,
+				"UNDRLYNG_STRAT_EXPRY_NUM" : 1,
+				"UNDRLYNG_STRAT_PCT_TGT_STK": 0.30,
+				"UNDRLYNG_STRAT_TGT_STK_TYPE" : "Delta",
+				"UNDRLYNG_STRAT_STK_VOL_PNTS" : 50,
+				"UNDRLYNG_STRAT_SETTLE_FLTRNG" : 0.05,
+				"UNDRLYNG_STRAT_FXD_SZNG" : 1,
+				"UNDRLYNG_STRAT_ROLL_FUT" : 0,
+				"UNDRLYNG_STRAT_FUT_EXPRY_THRSH_DAYS" : "N/A",
+				"UNDRLYNG_STRAT_NUM_STK" : 1,
+				"UNDRLYNG_STRAT_NTNL_MULT" : 0.000476,
+				"UNDRLYNG_STRAT_PSTN" : 1,
+				"UNDRLYNG_STRAT_DPNDNT" : 0,
+				"UNDRLYNG_STRAT_PRM_MULT" : "N/A",
+				"UNDRLYNG_STRAT_NUM_TWAP_WNDWS" : 1,
+				"UNDRLYNG_STRAT_DHI" : 0,
+				"UNDRLYNG_STRAT_OPI": 1,
+				"UNDRLYNG_STRAT_FUT_ROLL_WNDW_OFFSET" : "N/A",
+				"UNDRLYNG_STRAT_VAF" : 1,
+				"UNDRLYNG_STRAT_NUM_TWAP_WNDWS_EXPRY" : 1,
+				"UNDRLYNG_STRAT_NUM_TWAP_WNDWS_PT" : 1 
+			}
+		},
+		"TwapWindows" : {
+			"1": {
+				"WNDW1": {"OBS_IDENT":"FVS_0900_0930", "DOWIT":"Minutes", "EXEC_IDENT":"FVS_1000_1030", "DEWIT":"Minutes"},
+				"WNDW2": {"OBS_IDENT":"FVS_1200_1230", "DOWIT":"Minutes", "EXEC_IDENT":"FVS_1300_1330", "DEWIT":"Minutes"},
+				"WNDW3": {"OBS_IDENT":"FVS_1600_1630", "DOWIT":"Minutes", "EXEC_IDENT":"FVS_1700_1730", "DEWIT":"Minutes"},
+				"WNDW4": {"OBS_IDENT":"N/A", "DOWIT":"MtM", "EXEC_IDENT":"N/A", "DEWIT":"Settle"}	
+			},
+			"2": {
+				"WNDW1": {"OBS_IDENT":"N/A", "DOWIT":"MtM", "EXEC_IDENT":"N/A", "DEWIT":"Settle"}
+			}
+		},
+		"TwapWindowsExp" : {
+			"1": {
+				"WNDW1": {"OBS_IDENT":"FVS_0900_0930", "DOWIT":"Minutes", "EXEC_IDENT":"FVS_1000_1030", "DEWIT":"Minutes"},
+				"WNDW2": {"OBS_IDENT":"N/A", "DOWIT":"N/A", "EXEC_IDENT":"N/A", "DEWIT":"EDSP"}
+			},
+			"2": {
+				"WNDW1": {"OBS_IDENT":"N/A", "DOWIT":"N/A", "EXEC_IDENT":"N/A", "DEWIT":"EDSP"}
+			}
+		},
+		"UndStrategy" :[1,2],
+		"VegaCostRef" : [0.0, 25.0, 40.0, 60.0, 70.0],
+		"VegaCostCharges" : [0.075, 0.15, 0.30, 0.75, 1.20],
+		"DeltaCostRef" : [0.0, 25.0, 40.0, 60.0, 70.0],
+		"DeltaCostCharges" : [0.03, 0.045, 0.06, 0.12, 0.18],
+		"ReconDataItems": ["Index","Selected_Strips_Stacked","Combined_Option_Package", "Delta_Hedge","Index Comp"],
+		"DailyStateItems": ["idx_level","Combined_Option_Package"],
+		"Data" : "Data/input_data.xlsx",
+		"Holidays" : "Data/holidays.xlsx"
+	}
+}

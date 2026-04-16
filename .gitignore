@@ -1,0 +1,44 @@
+# =====================
+# Python
+# =====================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+
+# =====================
+# Virtual Environment
+# =====================
+venv/
+env/
+ENV/
+
+# =====================
+# Django
+# =====================
+*.log
+media/
+staticfiles/
+
+# migrations (optional - only if you want clean repo)
+# */migrations/*.py
+# !*/migrations/__init__.py
+
+# =====================
+# Environment variables
+# =====================
+.env
+*.env
+
+# =====================
+# IDE / Editor
+# =====================
+.vscode/
+.idea/
+*.swp
+
+# =====================
+# OS files
+# =====================
+.DS_Store
+Thumbs.db
