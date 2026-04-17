@@ -11,8 +11,7 @@ import pandas as pd
 
 class ChartLogic(APIView):
    
-    permission_classes=[IsAuthenticated]
-
+  
 
     def get(self, request):
         period = request.query_params.get("period", "ALL")

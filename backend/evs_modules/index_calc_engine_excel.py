@@ -87,7 +87,7 @@ def run_index_generator():
         upload_db = False
         
         start_dt = pd.to_datetime('2025-1-2')
-        end_dt = pd.to_datetime('2025-2-28')
+        end_dt = pd.to_datetime('2025-1-28')
         # start_dt = pd.to_datetime('today').date() - BDay(1)
         # end_dt = pd.to_datetime('today').date() - BDay(1)
         _date_range = pd.bdate_range(start=start_dt, end=end_dt)
